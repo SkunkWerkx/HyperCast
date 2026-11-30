@@ -14,6 +14,9 @@
 #' [num_format()], never inside a style mask.
 #'
 #' @format A named integer vector.
+#' @return A constant, not a function: a named integer vector of nine elements, each the
+#'   bit mask of the style it is named for, to combine with [bitwOr()] and pass as the
+#'   `flags` of [num_format()].
 #' @family formats
 #' @export
 #' @examples

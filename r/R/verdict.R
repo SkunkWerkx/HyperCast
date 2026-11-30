@@ -18,6 +18,9 @@ reasons <- c("empty", "malformed", "out_of_range")
 #' names its `keyword` instead).
 #'
 #' @format A named integer vector of the 32 codes the core publishes.
+#' @return A constant, not a function: a named integer vector of 32 elements. Each name is a
+#'   level of a verdict's `detail` factor and each value the number its `detail_code` column
+#'   holds for it.
 #' @family verdicts
 #' @export
 #' @examples

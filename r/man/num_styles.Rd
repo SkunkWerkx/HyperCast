@@ -9,6 +9,11 @@ A named integer vector.
 \usage{
 num_styles
 }
+\value{
+A constant, not a function: a named integer vector of nine elements, each the
+bit mask of the style it is named for, to combine with \code{\link[=bitwOr]{bitwOr()}} and pass as the
+\code{flags} of \code{\link[=num_format]{num_format()}}.
+}
 \description{
 The lenience flags and the separator policy of a \code{\link[=num_format]{num_format()}}, as bits: \code{grouping}
 (\code{1}, the group separator between digits), \code{parentheses} (\code{2}, accounting negatives,

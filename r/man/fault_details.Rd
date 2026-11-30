@@ -9,6 +9,11 @@ A named integer vector of the 32 codes the core publishes.
 \usage{
 fault_details
 }
+\value{
+A constant, not a function: a named integer vector of 32 elements. Each name is a
+level of a verdict's \code{detail} factor and each value the number its \code{detail_code} column
+holds for it.
+}
 \description{
 What exactly failed, beside a fault's broad reason: the core's shared vocabulary of
 details, by name and by its numeric code. A verdict's \code{detail} column is a factor over

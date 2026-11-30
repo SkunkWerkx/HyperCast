@@ -15,16 +15,16 @@ Authors@R: c(
     person("The simdjson authors", role = "cph",
            comment = "the UTF-8 algorithm simdutf8 is based on; see inst/AUTHORS")
   )
-Description: Parses booleans, characters, integers, reals, exact decimals, UUIDs,
-    dates, times, date-times, durations, Unix and spreadsheet serial instants from text,
-    under formats, field orders, precisions and epochs the caller declares rather than
-    guesses. Every parse returns a verdict: the value, or a closed reason (empty,
-    malformed, out of range) with the offending span of the input. The work is done by a
-    compiled 'Rust' core shared with the project's bindings for other languages, which
-    neither allocates nor panics. Every cast is vectorised and returns a data frame with
-    one verdict per element; no cast signals an error for its data. Optional declared
-    constraints (bounds, multiples, lengths and enumerations) judge each parsed value and
-    name the rule it broke.
+Description: Parses booleans, characters, integers, reals, exact decimals, universally
+    unique identifiers (UUIDs), dates, times, date-times, durations, Unix and spreadsheet
+    serial instants from text, under formats, field orders, precisions and epochs the
+    caller declares rather than guesses. Every parse returns a verdict: the value, or a
+    closed reason (empty, malformed, out of range) with the offending span of the input.
+    The work is done by a compiled 'Rust' core shared with the project's bindings for
+    other languages, which neither allocates nor panics. Every cast is vectorised and
+    returns a data frame with one verdict per element; no cast signals an error for its
+    data. Optional declared constraints (bounds, multiples, lengths and enumerations)
+    judge each parsed value and name the rule it broke.
 License: MIT + file LICENSE
 URL: https://github.com/SkunkWerkx/HyperCast
 BugReports: https://github.com/SkunkWerkx/HyperCast/issues
